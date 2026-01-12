@@ -1,8 +1,0 @@
-numpy
-pandas
-requests
-requests-cache
-retry-requests
-azure-functions
-azure-storage-blob
-openmeteo-requests
